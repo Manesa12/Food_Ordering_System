@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Breakfast Menu</title>
+  <style>
+    body {
+      background-color: #f8f8f8;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .menu-container {
+      background-color: #f5e9dc;
+      padding: 40px 30px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      width: 320px;
+    }
+
+    .image-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 15px;
+    }
+
+    .circular-image {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #ccc;
+    }
+
+    h2 {
+      color: #7a4c1e;
+      margin-bottom: 20px;
+    }
+
+    .menu-items {
+      text-align: left;
+      font-size: 16px;
+      color: #333;
+      margin-left: 30px;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      margin: 8px 0;
+      margin-right: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu-container">
+    <div class="image-wrapper">
+      <img src="breakfast.jpg" alt="Breakfast Image" class="circular-image"/>
+    </div>
+    <h2>Breakfast</h2>
+    <div class="menu-items">
+      <div class="item"><span>Chiura</span><span>Rs.25</span>   <a href="chiura.html">Add to Bag</a></div>
+      <div class="item"><span>Selroti</span><span>Rs.40</span>   <a href="Selroti.html">Add to Bag</a></div>
+      <div class="item"><span>Gundruk</span><span>Rs.50</span>   <a href="Gundruk.html">Add to Bag</a></div>
+      <div class="item"><span>Poha</span><span>Rs.40</span>     <a href="Poha.html">Add to Bag</a></div>
+      <div class="item"><span>Upma</span><span>Rs.40</span>     <a href="Upma.html">Add to Bag</a></div>
+      <div class="item"><span>Idli</span><span>Rs.50</span>     <a href="idli.html">Add to Bag</a></div>
+      <div class="item"><span>Sambhar</span><span>Rs.40</span>   <a href="Addtobag.html">Add to Bag</a></div>
+    </div>
+  </div>
+</body>
+</html>

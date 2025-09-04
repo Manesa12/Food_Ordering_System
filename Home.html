@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spice and Slice</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f9e9d7;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background-color: #f9e9d7;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      height: 60px;
+    }
+    nav {
+      display: flex;
+      gap: 30px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #442000;
+      font-size: 16px;
+    }
+    .auth-buttons a {
+      margin-left: 10px;
+      background-color: #d7a827;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #000;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      padding: 30px;
+      background-image: url('main.jpg');
+      background-size: cover;
+      color: #000;
+      min-height: 300px;
+    }
+    .hero h1 {
+      font-size: 36px;
+      color: #e03333;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+    .explore {
+      padding: 30px;
+    }
+    .explore h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .categories {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .category {
+      text-align: center;
+      flex: 1;
+    }
+    .category img {
+      width: 120px;
+      height: 120px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .category a{
+        text-decoration: none;
+        text-align: center;
+        color: #000;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="spice Nd slice.png" alt="Spice and Slice Logo" />
+    </div>
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+      <a href="Review .html">Review</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="Login.html">Login</a>
+      <a href="Register.html">Register</a></button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Spice and Slice</h1>
+      <p>Discover best food near you</p>
+    </div>
+  </div>
+
+  <section class="explore">
+    <h2>Explore</h2>
+    <div class="categories">
+      <div class="category">
+        <img src="breakfast.jpg" alt="Breakfast" />
+        <a href="Breakfast.html">Breakfast</a>
+      </div>
+      <div class="category">
+        <img src="Snacks.jpg" alt="Snacks" />
+        <a href="Snacks.html">Snacks</a>
+      </div>
+      <div class="category">
+        <img src="Chinese-food.jpg" alt="Chinese" />
+        <a href="Chinese.html">Chinese</a>
+      </div>
+      <div class="category">
+        <img src="tibetian.jpg" alt="Tibetian" />
+        <a href="Tibetian.html">Tibetian</a>
+      </div>
+      <div class="category">
+        <img src="nonveg.jpg">
+        <a href="Non-veg.html">Non-Veg</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

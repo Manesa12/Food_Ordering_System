@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <style>
+    body {
+      background-color: #f7ebde;
+      font-family: 'Georgia', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .login-container {
+      text-align: center;
+      width: 320px;
+    }
+
+    h2 {
+      color: #622a00;
+      margin-bottom: 40px;
+      font-size: 28px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin: 20px 0 5px;
+      font-size: 20px;
+      color: #622a00;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background-color: #f4b340;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    .forgot-password {
+      margin: 15px 0;
+    }
+
+    .forgot-password a {
+      text-decoration: none;
+      color: #622a00;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 10px 30px;
+      background-color: #f4b340;
+      border: none;
+      border-radius: 25px;
+      font-size: 18px;
+      color: #622a00;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #f2a12d;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required><br>
+     <br>
+      
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value.trim();
+
+      if (!username || !password) {
+        alert('Please enter both username and password.');
+        return;
+      }
+
+      // Placeholder login logic
+      alert(`Logging in as ${username}`);
+    });
+  </script>
+</body>
+</html>

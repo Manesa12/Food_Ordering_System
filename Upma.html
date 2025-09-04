@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Herb Rice Product Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background-color: #f9eee2;
+      color: #000;
+    }
+
+    .container {
+      padding: 60px 100px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin: 10px 0 30px;
+    }
+
+    .favourite {
+      display: flex;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .favourite button {
+      background-color: #f3b544;
+      border: none;
+      width: 60px;
+      height: 60px;
+      font-size: 24px;
+      cursor: pointer;
+      margin-right: 20px;
+    }
+
+    .quantity-control {
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .quantity-control button {
+      background-color: #f3b544;
+      border: none;
+      font-size: 24px;
+      width: 60px;
+      height: 50px;
+      cursor: pointer;
+    }
+
+    .quantity-control span {
+      background-color: #f3b544;
+      display: inline-block;
+      width: 60px;
+      text-align: center;
+      line-height: 50px;
+      font-size: 18px;
+    }
+
+    .add-to-bag {
+      display: flex;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    #add-to-bag-btn {
+      background-color: #f3b544;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #price {
+      margin-left: 20px;
+      font-size: 18px;
+    }
+
+    .payment-btn {
+      background-color: #f3b544;
+      border: none;
+      padding: 20px 40px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Upma</h1>
+    <h2>Rs.40.00</h2>
+
+    <div class="favourite">
+      <button id="favourite-btn">🤍</button>
+      <span>Add to Favourite</span>
+    </div>
+
+    <div class="quantity-control">
+      <button id="decrease">•</button>
+      <span id="quantity">1</span>
+      <button id="increase">+</button>
+    </div>
+
+    <div class="add-to-bag">
+      <button id="add-to-bag-btn">Add to Bag</button>
+      <span id="price">Rs.40.00</span>
+    </div>
+
+    <button class="payment-btn"><a href="Payment.html">Make Payment</a></button>
+  </div>
+
+  <script>
+    let quantity = 1;
+    const pricePerItem = 40;
+
+    const quantitySpan = document.getElementById("quantity");
+    const priceSpan = document.getElementById("price");
+
+    document.getElementById("increase").addEventListener("click", () => {
+      quantity++;
+      updateUI();
+    });
+
+    document.getElementById("decrease").addEventListener("click", () => {
+      if (quantity > 1) {
+        quantity--;
+        updateUI();
+      }
+    });
+
+    function updateUI() {
+      quantitySpan.textContent = quantity;
+      priceSpan.textContent = `Rs.${(quantity * pricePerItem).toFixed(2)}`;
+    }
+
+    // Favourite toggle
+    document.getElementById("favourite-btn").addEventListener("click", () => {
+      const btn = document.getElementById("favourite-btn");
+      btn.textContent = btn.textContent === "❤️" ? "🤍" : "❤️";
+    });
+  </script>
+</body>
+</html>
